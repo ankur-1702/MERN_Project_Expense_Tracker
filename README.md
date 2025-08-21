@@ -150,9 +150,6 @@ create config folder and add config.env file in it and all all env variables the
 
 
 
-## Demo
-
-Insert gif or link to demo
 
 
 
