@@ -157,7 +157,5 @@ create config folder and add config.env file in it and all all env variables the
 Insert gif or link to demo
 
 
-## License
 
-[MIT](https://choosealicense.com/licenses/mit/)
 
