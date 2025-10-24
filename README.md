@@ -1,5 +1,5 @@
 
-# Expense Management System using MERN Stack
+# BudgetBuddy(Expense Management System) using MERN Stack
 
 ### Vercel Link: https://expense-tracker-app-three-beryl.vercel.app/
 
